@@ -1,0 +1,4 @@
+{
+  "cohere_api": "YOUR_COHERE_API_KEY",
+  "voice_api": "YOUR_ELEVENLABS_API_KEY"
+}
